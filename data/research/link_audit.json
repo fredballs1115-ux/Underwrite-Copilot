@@ -1,1266 +1,1266 @@
 {
   "$schema_note": "Written by scripts/audit-source-links.mjs. lib/link-audit.ts consults this before rendering provenance links: ok:false renders as plain text.",
-  "audited_at": "2026-12-01T03:58:50.183Z",
+  "audited_at": "2026-12-08T03:03:57.035Z",
   "results": {
-    "https://apers.app/learn/asset-classes/retail/grocery-anchored-below-market-anchor-inline-economics": {
+    "https://ardorcre.com/medical-office-cap-rates/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:19.856Z"
+      "last_checked_at": "2026-12-08T03:03:26.839Z"
     },
     "https://api.census.gov/data/2023/acs/acs5/groups/B25024.html": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:19.893Z"
-    },
-    "https://ardorcre.com/medical-office-cap-rates/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:19.988Z"
+      "last_checked_at": "2026-12-08T03:03:26.877Z"
     },
     "https://apps-nccde.hub.arcgis.com": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.037Z"
+      "last_checked_at": "2026-12-08T03:03:26.935Z"
+    },
+    "https://apers.app/learn/asset-classes/retail/grocery-anchored-below-market-anchor-inline-economics": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:26.944Z"
     },
     "https://anchor1031.com/resources/education/opportunity-zone-hub": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.059Z"
-    },
-    "https://ballotpedia.org/Massachusetts_Question_9,_Prohibition_of_Rent_Control_Initiative_(1994": {
-      "ok": true,
-      "status": 202,
-      "last_checked_at": "2026-12-01T03:58:20.097Z"
-    },
-    "https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q2/us-reports/national/q22026usretailmarketbeat.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.181Z"
-    },
-    "https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q1/us-reports/industrial/hampton_roads_americas_alliance_marketbeat_industrial_q1_2026.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.207Z"
-    },
-    "https://blog.firstam.com/cre-insights/multifamily-cap-rates-poised-to-slip-in-2026": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:20.245Z"
+      "last_checked_at": "2026-12-08T03:03:26.980Z"
     },
     "https://arielpa.nyc/news/press-releases/second-quarter-nyc-multifamily-sales-jump-268-year-over-year-ariel-property-advisors-q2-multifamily-quarter-in-review-shows": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.249Z"
+      "last_checked_at": "2026-12-08T03:03:26.982Z"
     },
-    "https://bostonrealestatetimes.com/boston-multifamily-market-strengthens-in-q2-as-vacancy-falls-and-rents-rise/": {
+    "https://ballotpedia.org/Massachusetts_Question_9,_Prohibition_of_Rent_Control_Initiative_(1994": {
+      "ok": true,
+      "status": 202,
+      "last_checked_at": "2026-12-08T03:03:27.035Z"
+    },
+    "https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q2/us-reports/national/q22026usretailmarketbeat.pdf": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.307Z"
+      "last_checked_at": "2026-12-08T03:03:27.088Z"
     },
-    "https://chainstoreage.com/new-jersey-retail-vacancy-rates-continue-drop": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:20.441Z"
-    },
-    "https://barneswalker.com/legal-glossary/r/rent-control-prohibition-florida/": {
+    "https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q1/us-reports/industrial/hampton_roads_americas_alliance_marketbeat_industrial_q1_2026.pdf": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.458Z"
+      "last_checked_at": "2026-12-08T03:03:27.232Z"
     },
-    "https://clscre.com/blog/industrial-outdoor-storage-ios-financing-2026.html": {
+    "https://blog.firstam.com/cre-insights/multifamily-cap-rates-poised-to-slip-in-2026": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:20.469Z"
+      "last_checked_at": "2026-12-08T03:03:27.236Z"
     },
     "https://abgrealty.com/boston-retail-real-estate-trends-what-tenants-and-property-owners-should-watch-in-2026/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.482Z"
+      "last_checked_at": "2026-12-08T03:03:27.364Z"
+    },
+    "https://chainstoreage.com/new-jersey-retail-vacancy-rates-continue-drop": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:27.391Z"
+    },
+    "https://clscre.com/blog/industrial-outdoor-storage-ios-financing-2026.html": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:27.400Z"
+    },
+    "https://barneswalker.com/legal-glossary/r/rent-control-prohibition-florida/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:27.438Z"
     },
     "https://code.dccouncil.gov/us/dc/council/code/sections/42-3404.02": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.496Z"
-    },
-    "https://centercityphila.org/research-reports/retail": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.516Z"
-    },
-    "https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.05": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.544Z"
+      "last_checked_at": "2026-12-08T03:03:27.479Z"
     },
     "https://code.dccouncil.gov/us/dc/council/laws/26-80": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.573Z"
+      "last_checked_at": "2026-12-08T03:03:27.491Z"
     },
-    "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-278160": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:20.653Z"
-    },
-    "https://data-fairfaxcountygis.opendata.arcgis.com/datasets/Fairfaxcountygis::tax-administrations-real-estate-sales-data/about": {
+    "https://code.dccouncil.gov/us/dc/council/code/sections/42-3502.05": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.780Z"
-    },
-    "https://data.baltimorecity.gov": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:20.853Z"
-    },
-    "https://data.vbgov.com": {
-      "ok": false,
-      "status": null,
-      "last_checked_at": "2026-12-01T03:58:20.899Z"
-    },
-    "https://data.wprdc.org/api/3/action/datastore_search_sql?sql=SELECT": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.144Z"
-    },
-    "https://data.norfolk.gov": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.181Z"
-    },
-    "https://commercialobserver.com/2026/07/south-florida-miami-retail-leasing-vacancy-rent/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.193Z"
-    },
-    "https://deckard.com/resources/2026-str-regulations": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.228Z"
-    },
-    "https://dmped.dc.gov/release/mayor-bowser-releases-key-findings-new-study-and-strategic-plan-grow-dcs-retail-market-and": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.232Z"
-    },
-    "https://data.richmondgov.com": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.451Z"
-    },
-    "https://ecode360.com/36623772": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.590Z"
-    },
-    "https://essexrealtygroup.com/chicago-multifamily-report-april-2026/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.623Z"
-    },
-    "https://eyeonhousing.org/2026/05/single-family-built-to-rent-slowed-at-start-of-2026/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.694Z"
-    },
-    "https://evictionriskmap.com/rent-control-guide/delaware/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.739Z"
-    },
-    "https://freddiemac.gcs-web.com/news-releases/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:21.894Z"
-    },
-    "https://fred.stlouisfed.org/series/DGS10": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.025Z"
-    },
-    "https://geohub-loudoungis.opendata.arcgis.com": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.148Z"
-    },
-    "https://fred.stlouisfed.org/series/MORTGAGE30US": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.159Z"
-    },
-    "https://fred.stlouisfed.org/series/DRCRELEXFACBS": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.279Z"
-    },
-    "https://fred.stlouisfed.org/series/SOFR": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.291Z"
-    },
-    "https://gisdata-arlgis.opendata.arcgis.com/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.293Z"
-    },
-    "https://gisweb.pwcgov.org": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:22.309Z"
-    },
-    "https://housing.lacity.gov/wp-content/uploads/2023/06/LA-RENTER-Protections-Notification.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.469Z"
+      "last_checked_at": "2026-12-08T03:03:27.520Z"
     },
     "https://arbor.com/blog/single-family-rental-investment-snapshot-april-2026/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.530Z"
+      "last_checked_at": "2026-12-08T03:03:27.564Z"
     },
-    "https://hcr.ny.gov/system/files/documents/2026/07/gce-fact-sheet-05.04.26-update.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.611Z"
-    },
-    "https://inhabit.corcoran.com/nyc-residential-rental-market-report-july-2026/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.621Z"
-    },
-    "https://harborstoneadvisors.com/baltimore-metro-q1-2026-multifamily-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:22.888Z"
-    },
-    "https://icare.fairfaxcounty.gov/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.065Z"
-    },
-    "https://keelteam.com/post/mobile-home-park-cap-rates-explained/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.068Z"
-    },
-    "https://investmentgrade.com/nnn-cap-rates-2026/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.191Z"
-    },
-    "https://investmentgrade.com/mister-car-wash-credit-rating-nnn-cap-rate/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.195Z"
-    },
-    "https://investingincre.com/2026/08/13/phoenix-retail-real-estate-is-a-landlords-market/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.470Z"
-    },
-    "https://kidder.com/market-reports/los-angeles-multifamily-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.640Z"
-    },
-    "https://kidder.com/market-reports/los-angeles-industrial-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.643Z"
-    },
-    "https://housing.lacity.gov/residents/what-is-covered-under-the-rso": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.759Z"
-    },
-    "https://kidder.com/market-reports/los-angeles-retail-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.773Z"
-    },
-    "https://kidder.com/market-reports/los-angeles-office-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.778Z"
-    },
-    "https://kidder.com/market-reports/seattle-multifamily-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.923Z"
-    },
-    "https://kidder.com/wp-content/uploads/market_report/multifamily-market-research-san-francisco-2026-1q.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.952Z"
-    },
-    "https://kidder.com/market-reports/san-francisco-office-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:23.969Z"
-    },
-    "https://kidder.com/wp-content/uploads/market_report/retail-market-research-san-francisco-2026-1q.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.040Z"
-    },
-    "https://kidder.com/market-reports/seattle-office-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.087Z"
-    },
-    "https://kidder.com/market-reports/seattle-industrial-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.122Z"
-    },
-    "https://kidder.com/market-reports/seattle-retail-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.247Z"
-    },
-    "https://klnb.com/wp-content/uploads/2025/04/NAIKLNB_MD_Industrial_Q1_2025-1.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.347Z"
-    },
-    "https://klnb.com/wp-content/uploads/2026/04/NAIKLNB_MD_Office_Q1_2026.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.356Z"
-    },
-    "https://logis.loudoun.gov": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.432Z"
-    },
-    "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1226/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.481Z"
-    },
-    "https://law.justia.com/codes/georgia/title-44/chapter-7/article-1/section-44-7-19/": {
+    "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-278160": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:24.488Z"
-    },
-    "https://nmrk.imgix.net/uploads/fields/pdf-market-reports/1Q26-Richmond-Hampton-Roads-Multifamily-Report_2026-05-21-185215_gnmm.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.496Z"
+      "last_checked_at": "2026-12-08T03:03:27.702Z"
     },
     "https://crittendenreport.com/self-storage-in-2026-stability-and-optimism/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.555Z"
+      "last_checked_at": "2026-12-08T03:03:27.764Z"
     },
-    "https://otr.cfo.dc.gov/page/real-property-tax-rates": {
+    "https://data-fairfaxcountygis.opendata.arcgis.com/datasets/Fairfaxcountygis::tax-administrations-real-estate-sales-data/about": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.628Z"
+      "last_checked_at": "2026-12-08T03:03:27.801Z"
     },
-    "https://ota.dc.gov/release/rhc-publishes-new-rent-increase-caps-21-elderlydisability-tenants-41-other-rent-controlled": {
+    "https://centercityphila.org/research-reports/retail": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.634Z"
+      "last_checked_at": "2026-12-08T03:03:27.864Z"
+    },
+    "https://data.baltimorecity.gov": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:27.881Z"
+    },
+    "https://data.vbgov.com": {
+      "ok": false,
+      "status": null,
+      "last_checked_at": "2026-12-08T03:03:28.172Z"
+    },
+    "https://dmped.dc.gov/release/mayor-bowser-releases-key-findings-new-study-and-strategic-plan-grow-dcs-retail-market-and": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.271Z"
+    },
+    "https://deckard.com/resources/2026-str-regulations": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.340Z"
+    },
+    "https://bostonrealestatetimes.com/boston-multifamily-market-strengthens-in-q2-as-vacancy-falls-and-rents-rise/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.358Z"
+    },
+    "https://commercialobserver.com/2026/07/south-florida-miami-retail-leasing-vacancy-rent/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.392Z"
+    },
+    "https://data.wprdc.org/api/3/action/datastore_search_sql?sql=SELECT": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.418Z"
+    },
+    "https://data.norfolk.gov": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.421Z"
+    },
+    "https://eyeonhousing.org/2026/05/single-family-built-to-rent-slowed-at-start-of-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.656Z"
+    },
+    "https://essexrealtygroup.com/chicago-multifamily-report-april-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.739Z"
+    },
+    "https://evictionriskmap.com/rent-control-guide/delaware/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.770Z"
+    },
+    "https://ecode360.com/36623772": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.771Z"
+    },
+    "https://freddiemac.gcs-web.com/news-releases/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:28.970Z"
+    },
+    "https://geohub-loudoungis.opendata.arcgis.com": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.061Z"
+    },
+    "https://fred.stlouisfed.org/series/DGS10": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.161Z"
+    },
+    "https://fred.stlouisfed.org/series/MORTGAGE30US": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.179Z"
+    },
+    "https://fred.stlouisfed.org/series/SOFR": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.199Z"
+    },
+    "https://fred.stlouisfed.org/series/DRCRELEXFACBS": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.211Z"
+    },
+    "https://gisweb.pwcgov.org": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:29.216Z"
+    },
+    "https://gisdata-arlgis.opendata.arcgis.com/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.232Z"
+    },
+    "https://housing.lacity.gov/residents/what-is-covered-under-the-rso": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.422Z"
+    },
+    "https://housing.lacity.gov/wp-content/uploads/2023/06/LA-RENTER-Protections-Notification.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.461Z"
+    },
+    "https://hcr.ny.gov/system/files/documents/2026/07/gce-fact-sheet-05.04.26-update.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.511Z"
+    },
+    "https://inhabit.corcoran.com/nyc-residential-rental-market-report-july-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.523Z"
+    },
+    "https://keelteam.com/post/mobile-home-park-cap-rates-explained/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.698Z"
+    },
+    "https://investmentgrade.com/nnn-cap-rates-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.866Z"
+    },
+    "https://investmentgrade.com/mister-car-wash-credit-rating-nnn-cap-rate/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.867Z"
+    },
+    "https://icare.fairfaxcounty.gov/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:29.952Z"
+    },
+    "https://kidder.com/market-reports/los-angeles-industrial-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.124Z"
+    },
+    "https://kidder.com/market-reports/los-angeles-multifamily-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.291Z"
+    },
+    "https://kidder.com/market-reports/los-angeles-office-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.336Z"
+    },
+    "https://investingincre.com/2026/08/13/phoenix-retail-real-estate-is-a-landlords-market/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.375Z"
+    },
+    "https://kidder.com/market-reports/los-angeles-retail-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.482Z"
+    },
+    "https://kidder.com/market-reports/san-francisco-office-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.510Z"
+    },
+    "https://kidder.com/market-reports/seattle-multifamily-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.621Z"
+    },
+    "https://kidder.com/market-reports/seattle-industrial-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.672Z"
+    },
+    "https://kidder.com/wp-content/uploads/market_report/multifamily-market-research-san-francisco-2026-1q.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.679Z"
+    },
+    "https://harborstoneadvisors.com/baltimore-metro-q1-2026-multifamily-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.782Z"
+    },
+    "https://kidder.com/wp-content/uploads/market_report/retail-market-research-san-francisco-2026-1q.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.816Z"
+    },
+    "https://kidder.com/market-reports/seattle-office-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.826Z"
+    },
+    "https://kidder.com/market-reports/seattle-retail-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.837Z"
+    },
+    "https://klnb.com/wp-content/uploads/2025/04/NAIKLNB_MD_Industrial_Q1_2025-1.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.907Z"
+    },
+    "https://klnb.com/wp-content/uploads/2026/04/NAIKLNB_MD_Office_Q1_2026.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:30.910Z"
+    },
+    "https://law.justia.com/codes/georgia/title-44/chapter-7/article-1/section-44-7-19/": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:30.946Z"
+    },
+    "https://nmrk.imgix.net/uploads/fields/pdf-market-reports/1Q26-Richmond-Hampton-Roads-Multifamily-Report_2026-05-21-185215_gnmm.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:31.007Z"
     },
     "https://nmrk.imgix.net/uploads/fields/pdf-market-reports/1Q26-Washington-Metro-Industrial-Market-Report.pdf": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.715Z"
+      "last_checked_at": "2026-12-08T03:03:31.026Z"
+    },
+    "https://logis.loudoun.gov": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:31.045Z"
+    },
+    "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1226/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:31.129Z"
+    },
+    "https://ota.dc.gov/release/rhc-publishes-new-rent-increase-caps-21-elderlydisability-tenants-41-other-rent-controlled": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:31.188Z"
+    },
+    "https://otr.cfo.dc.gov/page/real-property-tax-rates": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:31.222Z"
     },
     "https://opendata.dc.gov/datasets/integrated-tax-system-public-extract-property-sales": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.727Z"
-    },
-    "https://phl.carto.com/api/v2/sql?q=SELECT": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.845Z"
+      "last_checked_at": "2026-12-08T03:03:31.277Z"
     },
     "https://mytax.dc.gov": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.887Z"
+      "last_checked_at": "2026-12-08T03:03:31.491Z"
     },
     "https://property.phila.gov/?p=": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:24.927Z"
-    },
-    "https://realestatesolutionist.substack.com/p/rv-listings-rundown-02262026": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:25.046Z"
-    },
-    "https://propertysearch.arlingtonva.us/": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:25.049Z"
-    },
-    "https://realcostiq.com/cap-rate/miami/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.177Z"
-    },
-    "https://rebusinessonline.com/mid-atlantic-retail-market-is-experiencing-methodical-growth/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.218Z"
-    },
-    "https://rebusinessonline.com/richmonds-mixed-use-boom-fuels-the-citys-retail-market/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.222Z"
-    },
-    "https://realcostiq.com/cap-rate/boston/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.300Z"
-    },
-    "https://rentguidelinesboard.cityofnewyork.us/2026-27-apartment-loft-order-58/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.344Z"
-    },
-    "https://partnersrealestate.com/research/atlanta-retail-q1-2026-quarterly-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.353Z"
-    },
-    "https://sdat.dat.maryland.gov/RealProperty/": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:25.405Z"
-    },
-    "https://selling-guide.fanniemae.com/sel/b4-2.1-03/ineligible-projects": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.462Z"
-    },
-    "https://rentguidelinesboard.cityofnewyork.us/resources/faqs/rent-control/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.487Z"
-    },
-    "https://skyviewadvisors.com/q1-2026-self-storage-industry-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.626Z"
-    },
-    "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0/query": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.733Z"
-    },
-    "https://tax.thomsonreuters.com/en/glossary/bonus-depreciation": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.748Z"
-    },
-    "https://takomaparkmd.gov/m/newsflash/home/detail/381": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.751Z"
-    },
-    "https://texas.public.law/statutes/tex._local_gov": {
-      "ok": false,
-      "status": 503,
-      "last_checked_at": "2026-12-01T03:58:25.892Z"
-    },
-    "https://thesisdriven.com/buy-box/niche-industrial-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:25.977Z"
-    },
-    "https://thesisdriven.com/guides/triple-net-lease": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.015Z"
-    },
-    "https://thestoragebrief.com/articles/self-storage-cap-rates-2026/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.070Z"
-    },
-    "https://tradenetlease.com/nnn-car-wash-listed-inventory-april-2026/": {
-      "ok": true,
-      "status": 307,
-      "last_checked_at": "2026-12-01T03:58:26.111Z"
-    },
-    "https://requitygroup.com/insights/mobile-home-park-cap-rates-tier-2026-guide": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.112Z"
-    },
-    "https://warecre.com/cre-insights/market-property-insights/seattle-warehouse-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.556Z"
-    },
-    "https://warecre.com/cre-insights/market-property-insights/chicago-warehouse-market-report/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.570Z"
-    },
-    "https://web.archive.org/web/20260922234125id_/https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.655Z"
-    },
-    "https://warespace.com/resources/market-reports/washington-dc": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.658Z"
-    },
-    "https://www.avisonyoung.us/web/los-angeles/office-market-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.835Z"
-    },
-    "https://www.baystreethospitality.com/post/us-hotel-revpar-diverges-2150bps-gateway-cap-rates-lag-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.842Z"
-    },
-    "https://www.bisnow.com/dallas-ft-worth/news/retail/weitzman-projects-grocery-anchored-retail-will-drive-dfw-to-4th-straight-year-of-record-occupancy-in-2026-132610": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.868Z"
-    },
-    "https://www.avisonyoung.us/w/big-box-vacancy-compresses-across-chicago-s-industrial-market": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.927Z"
-    },
-    "https://www.cbre.com/insights/books/us-real-estate-market-outlook-2026/multifamily": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:26.984Z"
-    },
-    "https://www.cbre.com/insights/figures/atlanta-industrial-figures-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.123Z"
-    },
-    "https://www.cbre.com/insights/figures/baltimore-industrial-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.445Z"
-    },
-    "https://www.cbre.com/insights/figures/baltimore-office-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.446Z"
-    },
-    "https://www.cbre.com/insights/figures/dallas-fort-worth-industrial-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.496Z"
-    },
-    "https://www.cbh.com/insights/articles/trumps-tax-bill-bonus-depreciation-cost-segregation/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.620Z"
-    },
-    "https://www.cbre.com/insights/figures/northern-virginia-office-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.753Z"
+      "last_checked_at": "2026-12-08T03:03:31.497Z"
     },
     "https://njbmagazine.com/njb-news-now/strong-industrial-demand-and-resilient-office-market-for-q1/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.808Z"
+      "last_checked_at": "2026-12-08T03:03:31.532Z"
     },
-    "https://www.cbre.com/insights/figures/los-angeles-industrial-figures-q2-2026": {
+    "https://phl.carto.com/api/v2/sql?q=SELECT": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.842Z"
+      "last_checked_at": "2026-12-08T03:03:31.578Z"
     },
-    "https://www.cbre.com/insights/figures/miami-industrial-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.846Z"
-    },
-    "https://www.cbre.com/insights/figures/miami-office-figures-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.848Z"
-    },
-    "https://www.cbre.com/insights/figures/philadelphia-multifamily-figures-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:27.872Z"
-    },
-    "https://www.cbre.com/insights/figures/richmond-industrial-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.203Z"
-    },
-    "https://www.cbre.com/insights/figures/richmond-office-figures-q1-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.232Z"
-    },
-    "https://www.cbre.com/insights/figures/san-francisco-office-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.246Z"
-    },
-    "https://www.cbre.com/insights/figures/washington-dc-office-figures-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.265Z"
-    },
-    "https://www.cbre.com/insights/reports/us-cap-rate-survey-h1-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.314Z"
-    },
-    "https://www.colliers.com/-/media/files/unitedstates/national/2026/colliers-us-retail-statistics-report-2026-q2.ashx": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.468Z"
-    },
-    "https://www.chicago.gov/city/en/depts/doh/provdrs/landlords/svcs/residential-landlord-and-tenant-ordinance.html": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.484Z"
-    },
-    "https://www.cnbc.com/2026/04/22/life-sciences-lab-real-estate-rebound.html": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:28.970Z"
-    },
-    "https://www.colliers.com/en/download-article?itemId=e740e46c-55f6-4fdb-ac63-52f0bbb99be3": {
-      "ok": false,
-      "status": 404,
-      "last_checked_at": "2026-12-01T03:58:28.992Z"
-    },
-    "https://www.cbre.com/insights/reports/global-data-center-trends-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.243Z"
-    },
-    "https://silberproperties.com/the-net-lease-market-at-mid-year-cap-rates-hold-as-the-market-splits-in-two/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.352Z"
-    },
-    "https://www.colliers.com/en/research/atlanta/2026-q2-atlanta-retail-market-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.368Z"
-    },
-    "https://www.colliers.com/en/research/atlanta/2026-q2-atlanta-office-market-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.535Z"
-    },
-    "https://www.colliers.com/en/research/boston/greater-boston-industrial-report-2026q1": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.657Z"
-    },
-    "https://www.colliers.com/en/research/boston/greater-boston-industrial-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.718Z"
-    },
-    "https://www.colliers.com/en/research/boston/greater-boston-office-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.899Z"
-    },
-    "https://www.colliers.com/en/research/miami/1q26-miami-dade-county-retail": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:29.990Z"
-    },
-    "https://www.colliers.com/en/research/dallas/dfw-office-market-report-2026-q2": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.191Z"
-    },
-    "https://www.colliers.com/en/research/miami/2q26-miami-dade-county-office": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.292Z"
-    },
-    "https://www.colliers.com/en/research/miami/2q26-miami-dade-county-industrial": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.335Z"
-    },
-    "https://www.commerce.wa.gov/housing-policy/hb1217-landlord-resource-center/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.592Z"
-    },
-    "https://www.colliers.com/en/research/philadelphia/2026-q2-philadelphia-regional-industrial-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.670Z"
-    },
-    "https://www.colliers.com/en/research/philadelphia/2026-q2-philadelphia-regional-office-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.750Z"
-    },
-    "https://www.colliers.com/en/research/washington-dc/maryland-industrial-market-report-2026-q1": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.753Z"
-    },
-    "https://www.commercialsearch.com/news/life-science-sector-faces-excess-vacancy-after-construction-boom/": {
+    "https://realestatesolutionist.substack.com/p/rv-listings-rundown-02262026": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:30.795Z"
+      "last_checked_at": "2026-12-08T03:03:31.704Z"
     },
-    "https://www.colliers.com/en/research/washington-dc/suburban-maryland-office-market-report-2026-q1": {
+    "https://realcostiq.com/cap-rate/miami/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.811Z"
+      "last_checked_at": "2026-12-08T03:03:31.744Z"
     },
-    "https://www.colliers.com/en/research/washington-dc/washington-dc-office-market-report-2026-q2": {
+    "https://realcostiq.com/cap-rate/boston/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:30.963Z"
+      "last_checked_at": "2026-12-08T03:03:31.780Z"
     },
-    "https://www.crowe.com/insights/tax-news-highlights/obbba-makes-enhanced-opportunity-zones-permanent": {
+    "https://propertysearch.arlingtonva.us/": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:31.001Z"
+      "last_checked_at": "2026-12-08T03:03:31.868Z"
     },
-    "https://www.creghealthcare.com/pages/blog/medical-office-cap-rates-2026.html": {
+    "https://rebusinessonline.com/mid-atlantic-retail-market-is-experiencing-methodical-growth/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:31.156Z"
+      "last_checked_at": "2026-12-08T03:03:31.900Z"
     },
-    "https://www.credaily.com/briefs/single-family-rental-cap-rates-rise-nationwide/": {
+    "https://rebusinessonline.com/richmonds-mixed-use-boom-fuels-the-citys-retail-market/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:31.271Z"
+      "last_checked_at": "2026-12-08T03:03:31.905Z"
     },
     "https://opendata.maryland.gov/resource/ed4q-f8tm.json?$where=": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:31.760Z"
+      "last_checked_at": "2026-12-08T03:03:31.943Z"
     },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/boston-marketbeats/office": {
+    "https://rentguidelinesboard.cityofnewyork.us/2026-27-apartment-loft-order-58/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:32.595Z"
+      "last_checked_at": "2026-12-08T03:03:31.986Z"
     },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats": {
+    "https://rentguidelinesboard.cityofnewyork.us/resources/faqs/rent-control/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:32.965Z"
+      "last_checked_at": "2026-12-08T03:03:31.994Z"
     },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/new-york-city-area-marketbeats/manhattan-office": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:32.967Z"
-    },
-    "https://www.cushmanwakefield.com/en/insights/life-science-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.102Z"
-    },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats/multifamily": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.160Z"
-    },
-    "https://www.federalregister.gov/d/2026-17891": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.164Z"
-    },
-    "https://www.forbes.com/sites/jennifercastenson/2026/06/22/infill-housing-real-estates-diamond-in-the-rough/": {
+    "https://sdat.dat.maryland.gov/RealProperty/": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:33.290Z"
+      "last_checked_at": "2026-12-08T03:03:32.071Z"
     },
-    "https://www.globenewswire.com/news-release/2026/08/20/3348688/0/en/mortgage-rates-decline-for-second-consecutive-week.html": {
+    "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0/query": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.398Z"
+      "last_checked_at": "2026-12-08T03:03:32.095Z"
     },
-    "https://www.datacenterfrontier.com/energy/article/55352453/cbres-2026-data-center-outlook-demand-surges-as-delivery-becomes-the-constraint": {
+    "https://takomaparkmd.gov/m/newsflash/home/detail/381": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.412Z"
+      "last_checked_at": "2026-12-08T03:03:32.311Z"
     },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats/cbd-office": {
+    "https://selling-guide.fanniemae.com/sel/b4-2.1-03/ineligible-projects": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.422Z"
+      "last_checked_at": "2026-12-08T03:03:32.337Z"
     },
-    "https://www.housingwire.com/articles/empty-lots-zillow-housing-shortage/": {
+    "https://requitygroup.com/insights/mobile-home-park-cap-rates-tier-2026-guide": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.468Z"
+      "last_checked_at": "2026-12-08T03:03:32.432Z"
     },
-    "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx": {
-      "ok": true,
-      "status": 202,
-      "last_checked_at": "2026-12-01T03:58:33.645Z"
-    },
-    "https://www.hud.gov/program_offices/administration/hudclips/handbooks/hsgh": {
+    "https://tax.thomsonreuters.com/en/glossary/bonus-depreciation": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.666Z"
+      "last_checked_at": "2026-12-08T03:03:32.457Z"
     },
-    "https://www.hud.gov/opportunity-zones/updates": {
+    "https://texas.public.law/statutes/tex._local_gov": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.669Z"
+      "last_checked_at": "2026-12-08T03:03:32.709Z"
     },
-    "https://www.hotelnewsresource.com/article142335.html": {
+    "https://thesisdriven.com/buy-box/niche-industrial-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.736Z"
+      "last_checked_at": "2026-12-08T03:03:32.778Z"
     },
-    "https://www.ilga.gov/Documents/legislation/ilcs/documents/005008250K5.htm": {
+    "https://thesisdriven.com/guides/triple-net-lease": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:32.780Z"
+    },
+    "https://thestoragebrief.com/articles/self-storage-cap-rates-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:32.858Z"
+    },
+    "https://tradenetlease.com/nnn-car-wash-listed-inventory-april-2026/": {
+      "ok": true,
+      "status": 307,
+      "last_checked_at": "2026-12-08T03:03:32.955Z"
+    },
+    "https://skyviewadvisors.com/q1-2026-self-storage-industry-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.107Z"
+    },
+    "https://warecre.com/cre-insights/market-property-insights/seattle-warehouse-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.330Z"
+    },
+    "https://warecre.com/cre-insights/market-property-insights/chicago-warehouse-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.377Z"
+    },
+    "https://warespace.com/resources/market-reports/washington-dc": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.449Z"
+    },
+    "https://www.baystreethospitality.com/post/us-hotel-revpar-diverges-2150bps-gateway-cap-rates-lag-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.596Z"
+    },
+    "https://www.avisonyoung.us/w/big-box-vacancy-compresses-across-chicago-s-industrial-market": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.771Z"
+    },
+    "https://www.bisnow.com/dallas-ft-worth/news/retail/weitzman-projects-grocery-anchored-retail-will-drive-dfw-to-4th-straight-year-of-record-occupancy-in-2026-132610": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.792Z"
+    },
+    "https://web.archive.org/web/20260922234125id_/https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.837Z"
+    },
+    "https://partnersrealestate.com/research/atlanta-retail-q1-2026-quarterly-market-report/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.881Z"
+    },
+    "https://data.richmondgov.com": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.886Z"
+    },
+    "https://www.avisonyoung.us/web/los-angeles/office-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.907Z"
+    },
+    "https://www.cbre.com/insights/books/us-real-estate-market-outlook-2026/multifamily": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:33.962Z"
+    },
+    "https://www.cbre.com/insights/figures/baltimore-office-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.011Z"
+    },
+    "https://www.cbre.com/insights/figures/baltimore-industrial-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.051Z"
+    },
+    "https://www.cbre.com/insights/figures/dallas-fort-worth-industrial-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.063Z"
+    },
+    "https://www.cbre.com/insights/figures/los-angeles-industrial-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.100Z"
+    },
+    "https://www.cbre.com/insights/figures/miami-industrial-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.153Z"
+    },
+    "https://www.cbre.com/insights/figures/northern-virginia-office-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.195Z"
+    },
+    "https://www.cbre.com/insights/figures/richmond-industrial-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.313Z"
+    },
+    "https://www.cbre.com/insights/figures/richmond-office-figures-q1-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.334Z"
+    },
+    "https://www.cbre.com/insights/figures/atlanta-industrial-figures-report-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.442Z"
+    },
+    "https://www.cbre.com/insights/figures/san-francisco-office-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.448Z"
+    },
+    "https://www.cbre.com/insights/figures/washington-dc-office-figures-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.468Z"
+    },
+    "https://www.cbre.com/insights/reports/us-cap-rate-survey-h1-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.580Z"
+    },
+    "https://www.cbh.com/insights/articles/trumps-tax-bill-bonus-depreciation-cost-segregation/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.628Z"
+    },
+    "https://www.colliers.com/-/media/files/unitedstates/national/2026/colliers-us-retail-statistics-report-2026-q2.ashx": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.759Z"
+    },
+    "https://www.chicago.gov/city/en/depts/doh/provdrs/landlords/svcs/residential-landlord-and-tenant-ordinance.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:34.773Z"
+    },
+    "https://www.colliers.com/en/download-article?itemId=e740e46c-55f6-4fdb-ac63-52f0bbb99be3": {
       "ok": false,
-      "status": null,
-      "last_checked_at": "2026-12-01T03:58:33.800Z"
+      "status": 404,
+      "last_checked_at": "2026-12-08T03:03:35.273Z"
     },
-    "https://www.hospitalitynet.org/report/4132704/hvs-us-market-pulse-may-2026": {
+    "https://www.cnbc.com/2026/04/22/life-sciences-lab-real-estate-rebound.html": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.826Z"
+      "last_checked_at": "2026-12-08T03:03:35.364Z"
     },
-    "https://www.jll.com/en-us/insights/market-dynamics/dallas-fort-worth-industrial": {
+    "https://www.cbre.com/insights/figures/philadelphia-multifamily-figures-report-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.884Z"
+      "last_checked_at": "2026-12-08T03:03:35.404Z"
     },
-    "https://www.jll.com/en-us/insights/market-dynamics/atlanta-industrial": {
+    "https://www.cbre.com/insights/figures/miami-office-figures-report-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.889Z"
+      "last_checked_at": "2026-12-08T03:03:35.602Z"
     },
-    "https://www.jll.com/en-us/insights/market-dynamics/philadelphia-cbd-office": {
+    "https://www.colliers.com/en/research/atlanta/2026-q2-atlanta-office-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.968Z"
+      "last_checked_at": "2026-12-08T03:03:35.720Z"
     },
-    "https://www.jll.com/en-us/insights/market-perspectives/seniors-housing-care-investor-survey-and-trend-outlook": {
+    "https://www.colliers.com/en/research/boston/greater-boston-industrial-report-2026q1": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:33.969Z"
+      "last_checked_at": "2026-12-08T03:03:35.988Z"
     },
-    "https://www.jll.com/en-us/insights/market-dynamics/hampton-roads-industrial": {
+    "https://www.colliers.com/en/research/atlanta/2026-q2-atlanta-retail-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.015Z"
+      "last_checked_at": "2026-12-08T03:03:36.004Z"
     },
-    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/seattle-bellevue-marketbeats": {
+    "https://www.colliers.com/en/research/boston/greater-boston-industrial-report-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.061Z"
+      "last_checked_at": "2026-12-08T03:03:36.169Z"
     },
-    "https://www.institutionalpropertyadvisors.com/research/market-report/retail/washington-dc/washingtondc-2026-investment-forecast-retail-market-report": {
+    "https://silberproperties.com/the-net-lease-market-at-mid-year-cap-rates-hold-as-the-market-splits-in-two/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.126Z"
+      "last_checked_at": "2026-12-08T03:03:36.234Z"
     },
-    "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/washington-dc-multifamily-market-outlook": {
+    "https://www.colliers.com/en/research/boston/greater-boston-office-report-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.271Z"
+      "last_checked_at": "2026-12-08T03:03:36.398Z"
     },
-    "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/san-francisco-multifamily-market-outlook": {
+    "https://www.colliers.com/en/research/dallas/dfw-office-market-report-2026-q2": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.299Z"
+      "last_checked_at": "2026-12-08T03:03:36.654Z"
     },
-    "https://www.lument.com/momentum-building-in-northern-new-jersey-multifamily-market/": {
+    "https://www.colliers.com/en/research/miami/2q26-miami-dade-county-industrial": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.444Z"
+      "last_checked_at": "2026-12-08T03:03:36.667Z"
     },
-    "https://www.jerseycitynj.gov/cityhall/HousingAndDevelopment/housingpreservation/landlordtenantrelations": {
+    "https://www.colliers.com/en/research/miami/1q26-miami-dade-county-retail": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.584Z"
+      "last_checked_at": "2026-12-08T03:03:36.674Z"
     },
-    "https://www.kbcadvisors.com/insights/q2-2026-greater-philadelphia-market-report": {
+    "https://www.cbre.com/insights/reports/global-data-center-trends-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.724Z"
+      "last_checked_at": "2026-12-08T03:03:36.802Z"
     },
-    "https://www.marcusmillichap.com/research/market-report/atlanta/atlanta-2q26-multifamily-market-report": {
+    "https://www.colliers.com/en/research/miami/2q26-miami-dade-county-office": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.786Z"
+      "last_checked_at": "2026-12-08T03:03:36.823Z"
     },
-    "https://www.marcusmillichap.com/research/market-report/baltimore/baltimore-2q-2026-multifamily-market-report": {
+    "https://www.commercialsearch.com/news/life-science-sector-faces-excess-vacancy-after-construction-boom/": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:37.039Z"
+    },
+    "https://www.commerce.wa.gov/housing-policy/hb1217-landlord-resource-center/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.944Z"
+      "last_checked_at": "2026-12-08T03:03:37.068Z"
     },
-    "https://www.marcusmillichap.com/research/market-report/baltimore/baltimore-2026-investment-forecast-retail-market-report": {
+    "https://www.colliers.com/en/research/philadelphia/2026-q2-philadelphia-regional-industrial-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:34.991Z"
+      "last_checked_at": "2026-12-08T03:03:37.142Z"
     },
-    "https://www.kbkg.com/feature/obbb-tax-bill-makes-100-bonus-depreciation-permanent-what-you-need-to-know": {
+    "https://www.colliers.com/en/research/philadelphia/2026-q2-philadelphia-regional-office-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.023Z"
+      "last_checked_at": "2026-12-08T03:03:37.183Z"
     },
-    "https://www.marcusmillichap.com/research/market-report/miami-dade/miami-dade-2q26-multifamily-market-report": {
+    "https://www.colliers.com/en/research/washington-dc/maryland-industrial-market-report-2026-q1": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.047Z"
+      "last_checked_at": "2026-12-08T03:03:37.357Z"
+    },
+    "https://www.colliers.com/en/research/washington-dc/suburban-maryland-office-market-report-2026-q1": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:37.371Z"
+    },
+    "https://www.crowe.com/insights/tax-news-highlights/obbba-makes-enhanced-opportunity-zones-permanent": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:37.389Z"
+    },
+    "https://www.colliers.com/en/research/washington-dc/washington-dc-office-market-report-2026-q2": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:37.406Z"
+    },
+    "https://www.creghealthcare.com/pages/blog/medical-office-cap-rates-2026.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:37.490Z"
+    },
+    "https://www.credaily.com/briefs/single-family-rental-cap-rates-rise-nationwide/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:37.750Z"
     },
     "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/baltimore-marketbeats": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.159Z"
+      "last_checked_at": "2026-12-08T03:03:38.974Z"
     },
-    "https://www.matthews.com/insights/boston-ma-multifamily-market-report-june-2026": {
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/boston-marketbeats/office": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.206Z"
+      "last_checked_at": "2026-12-08T03:03:39.046Z"
     },
-    "https://www.marcusmillichap.com/research/market-report/northern-new-jersey/northern-new-jersey-2026-investment-forecast-multifamily-market-report": {
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats/cbd-office": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.252Z"
+      "last_checked_at": "2026-12-08T03:03:39.048Z"
+    },
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.186Z"
+    },
+    "https://www.forbes.com/sites/jennifercastenson/2026/06/22/infill-housing-real-estates-diamond-in-the-rough/": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:39.355Z"
+    },
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/new-york-city-area-marketbeats/manhattan-office": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.404Z"
+    },
+    "https://www.cushmanwakefield.com/en/insights/life-science-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.543Z"
+    },
+    "https://www.datacenterfrontier.com/energy/article/55352453/cbres-2026-data-center-outlook-demand-surges-as-delivery-becomes-the-constraint": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.557Z"
+    },
+    "https://www.federalregister.gov/d/2026-17891": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.611Z"
+    },
+    "https://www.housingwire.com/articles/empty-lots-zillow-housing-shortage/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.668Z"
+    },
+    "https://www.hud.gov/program_offices/administration/hudclips/handbooks/hsgh": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.809Z"
+    },
+    "https://www.hud.gov/opportunity-zones/updates": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.810Z"
+    },
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/seattle-bellevue-marketbeats": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.837Z"
+    },
+    "https://www.hotelnewsresource.com/article142335.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.908Z"
+    },
+    "https://www.globenewswire.com/news-release/2026/08/20/3348688/0/en/mortgage-rates-decline-for-second-consecutive-week.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:39.957Z"
+    },
+    "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY27_FMRs.xlsx": {
+      "ok": true,
+      "status": 202,
+      "last_checked_at": "2026-12-08T03:03:40.014Z"
+    },
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/005008250K5.htm": {
+      "ok": false,
+      "status": null,
+      "last_checked_at": "2026-12-08T03:03:40.094Z"
+    },
+    "https://www.hospitalitynet.org/report/4132704/hvs-us-market-pulse-may-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.107Z"
+    },
+    "https://www.jll.com/en-us/insights/market-dynamics/dallas-fort-worth-industrial": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.133Z"
+    },
+    "https://www.jll.com/en-us/insights/market-dynamics/atlanta-industrial": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.151Z"
+    },
+    "https://www.jll.com/en-us/insights/market-perspectives/seniors-housing-care-investor-survey-and-trend-outlook": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.227Z"
+    },
+    "https://www.institutionalpropertyadvisors.com/research/market-report/retail/washington-dc/washingtondc-2026-investment-forecast-retail-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.330Z"
+    },
+    "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/san-francisco-multifamily-market-outlook": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.419Z"
+    },
+    "https://www.jpmorgan.com/insights/real-estate/commercial-term-lending/washington-dc-multifamily-market-outlook": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.513Z"
+    },
+    "https://www.lument.com/momentum-building-in-northern-new-jersey-multifamily-market/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:40.781Z"
+    },
+    "https://www.jerseycitynj.gov/cityhall/HousingAndDevelopment/housingpreservation/landlordtenantrelations": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.056Z"
+    },
+    "https://www.jll.com/en-us/insights/market-dynamics/hampton-roads-industrial": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.226Z"
+    },
+    "https://www.kbkg.com/feature/obbb-tax-bill-makes-100-bonus-depreciation-permanent-what-you-need-to-know": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.284Z"
+    },
+    "https://www.jll.com/en-us/insights/market-dynamics/philadelphia-cbd-office": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.294Z"
+    },
+    "https://www.kbcadvisors.com/insights/q2-2026-greater-philadelphia-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.307Z"
+    },
+    "https://www.marcusmillichap.com/research/market-report/atlanta/atlanta-2q26-multifamily-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.393Z"
+    },
+    "https://www.marcusmillichap.com/research/market-report/baltimore/baltimore-2026-investment-forecast-retail-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.658Z"
+    },
+    "https://www.marcusmillichap.com/research/market-report/baltimore/baltimore-2q-2026-multifamily-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.732Z"
+    },
+    "https://www.marcusmillichap.com/research/market-report/miami-dade/miami-dade-2q26-multifamily-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:41.759Z"
     },
     "https://www.marcusmillichap.com/research/market-report/new-york-city/new-york-city-2026-investment-forecast-multifamily-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.253Z"
+      "last_checked_at": "2026-12-08T03:03:41.840Z"
     },
-    "https://www.matthews.com/insights/boston-retail-2025": {
+    "https://www.marcusmillichap.com/research/market-report/northern-new-jersey/northern-new-jersey-2026-investment-forecast-multifamily-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.336Z"
-    },
-    "https://www.matthews.com/insights/los-angeles-multifamily-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.377Z"
-    },
-    "https://www.matthews.com/insights/dallas-fort-worth-multifamily-q1-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.387Z"
+      "last_checked_at": "2026-12-08T03:03:41.922Z"
     },
     "https://www.matthews.com/insights/ios-sector-update-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.393Z"
-    },
-    "https://www.marcusmillichap.com/research/market-report/washington-dc/washington-dc-2q26-industrial-market-report": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.480Z"
-    },
-    "https://www.matthews.com/insights/los-angeles-ca-retail-market-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.484Z"
+      "last_checked_at": "2026-12-08T03:03:42.078Z"
     },
     "https://www.marcusmillichap.com/research/market-report/philadelphia/philadelphia-2026-investment-forecast-retail-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.525Z"
+      "last_checked_at": "2026-12-08T03:03:42.114Z"
+    },
+    "https://www.marcusmillichap.com/research/market-report/washington-dc/washington-dc-2q26-industrial-market-report": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.135Z"
+    },
+    "https://www.matthews.com/insights/boston-retail-2025": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.149Z"
+    },
+    "https://www.matthews.com/insights/dallas-fort-worth-multifamily-q1-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.170Z"
+    },
+    "https://www.matthews.com/insights/boston-ma-multifamily-market-report-june-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.172Z"
+    },
+    "https://www.matthews.com/insights/los-angeles-ca-retail-market-report-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.406Z"
     },
     "https://www.matthews.com/insights/new-york-industrial-market-report-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.601Z"
-    },
-    "https://www.matthews.com/insights/new-york-retail-market-report-q2-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.602Z"
+      "last_checked_at": "2026-12-08T03:03:42.422Z"
     },
     "https://www.matthews.com/insights/q1-2026-dallas-fort-worth-tx-retail-market-report": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.604Z"
+      "last_checked_at": "2026-12-08T03:03:42.490Z"
+    },
+    "https://www.matthews.com/insights/los-angeles-multifamily-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.491Z"
     },
     "https://www.matthews.com/insights/san-francisco-industrial-q2-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.620Z"
+      "last_checked_at": "2026-12-08T03:03:42.507Z"
+    },
+    "https://www.matthews.com/insights/new-york-retail-market-report-q2-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.522Z"
     },
     "https://www.minut.com/blog/short-term-rental-laws-us": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.693Z"
-    },
-    "https://www.matthews.com/insights/top-10-multifamily-markets-in-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.766Z"
-    },
-    "https://www.mmcginvest.com/post/u-s-senior-housing-market-report-2026-outlook-occupancy-cap-rates-and-forecasts-through-2031": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.798Z"
-    },
-    "https://www.montgomerycountypa.gov": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.831Z"
-    },
-    "https://www.mmcginvest.com/post/us-medical-office-market-outlook-2026-full-waiting-rooms-empty-pipelines": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:35.965Z"
-    },
-    "https://www.nmrk.com/insights/market-report/baltimore-market-reports": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:36.049Z"
+      "last_checked_at": "2026-12-08T03:03:42.671Z"
     },
     "https://www.montgomerycountymd.gov/department-housing-community-affairs/rent-stabilization": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.058Z"
+      "last_checked_at": "2026-12-08T03:03:42.770Z"
     },
-    "https://www.nic.org/blog/senior-housing-occupancy-climbs-in-second-quarter-2026/": {
+    "https://www.matthews.com/insights/top-10-multifamily-markets-in-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.062Z"
+      "last_checked_at": "2026-12-08T03:03:42.814Z"
+    },
+    "https://www.montgomerycountypa.gov": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.851Z"
+    },
+    "https://www.mmcginvest.com/post/u-s-senior-housing-market-report-2026-outlook-occupancy-cap-rates-and-forecasts-through-2031": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.906Z"
+    },
+    "https://www.mmcginvest.com/post/us-medical-office-market-outlook-2026-full-waiting-rooms-empty-pipelines": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:42.909Z"
+    },
+    "https://www.nmrk.com/insights/market-report/baltimore-market-reports": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:43.123Z"
     },
     "https://www.nmrk.com/insights/market-report/hampton-roads-real-estate-market-reports": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:36.068Z"
-    },
-    "https://www.nmrk.com/insights/market-report/northern-new-jersey-market-reports": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:36.109Z"
-    },
-    "https://www.nahb.org/blog/2025/12/sponsored-acres-infill-sourcing-to-boost-margins": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.202Z"
-    },
-    "https://www.nmrk.com/insights/market-report/richmond-real-estate-market-reports": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:36.212Z"
-    },
-    "https://www.nmrk.com/insights/market-report/northern-virginia-market-reports": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:36.220Z"
-    },
-    "https://www.nahb.org/blog/2025/08/opprtunity-zones-one-big-beautiful-bill-act": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.223Z"
+      "last_checked_at": "2026-12-08T03:03:43.181Z"
     },
     "https://www.miamirealtors.com/2026/04/20/broward-county-emerging-as-top-multifamily-investment-market/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.328Z"
+      "last_checked_at": "2026-12-08T03:03:43.186Z"
+    },
+    "https://www.nahb.org/blog/2025/12/sponsored-acres-infill-sourcing-to-boost-margins": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:43.187Z"
+    },
+    "https://www.nahb.org/blog/2025/08/opprtunity-zones-one-big-beautiful-bill-act": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:43.218Z"
+    },
+    "https://www.nic.org/blog/senior-housing-occupancy-climbs-in-second-quarter-2026/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:43.260Z"
+    },
+    "https://www.nmrk.com/insights/market-report/northern-new-jersey-market-reports": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:43.282Z"
+    },
+    "https://www.nmrk.com/insights/market-report/northern-virginia-market-reports": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:43.295Z"
+    },
+    "https://www.nmrk.com/insights/market-report/richmond-real-estate-market-reports": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:43.301Z"
     },
     "https://www.northmarq.com/insights/insights/atlantas-multifamily-vacancy-shrinks-lowest-level-nearly-three-years": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:36.792Z"
-    },
-    "https://www.northmarq.com/insights/insights/declining-multifamily-vacancy-fuels-continued-rent-growth-hampton-roads": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.171Z"
-    },
-    "https://www.northmarq.com/insights/insights/easing-construction-rebalances-regional-outlook-washington-dc-multifamily-market": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.220Z"
-    },
-    "https://www.northmarq.com/insights/insights/boston-multifamily-transaction-activity-accelerates-q1-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.446Z"
-    },
-    "https://www.northmarq.com/insights/insights/richmonds-multifamily-vacancy-holds-steady-amid-elevated-supply-q1-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.463Z"
-    },
-    "https://www.odu.edu/evwilliams-center/reports": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.524Z"
+      "last_checked_at": "2026-12-08T03:03:44.065Z"
     },
     "https://www.northmarq.com/insights/insights/dallas-fort-worth-multifamily-rents-and-occupancy-climb-open-q1-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.596Z"
+      "last_checked_at": "2026-12-08T03:03:44.581Z"
+    },
+    "https://www.northmarq.com/insights/insights/easing-construction-rebalances-regional-outlook-washington-dc-multifamily-market": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:44.594Z"
+    },
+    "https://www.northmarq.com/insights/insights/declining-multifamily-vacancy-fuels-continued-rent-growth-hampton-roads": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:44.603Z"
     },
     "https://www.northmarq.com/insights/insights/multifamily-fundamentals-philadelphia-remain-stable-despite-wave-new-supply": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.644Z"
+      "last_checked_at": "2026-12-08T03:03:44.609Z"
     },
-    "https://www.northmarq.com/insights/insights/vacancy-rises-richmond-new-multifamily-supply-continues-deliver": {
+    "https://www.northmarq.com/insights/insights/boston-multifamily-transaction-activity-accelerates-q1-2026": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.656Z"
+      "last_checked_at": "2026-12-08T03:03:44.617Z"
+    },
+    "https://www.odu.edu/evwilliams-center/reports": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:44.835Z"
+    },
+    "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/chicago-marketbeats/multifamily": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:44.900Z"
     },
     "https://www.peoples-law.org/baltimore-city-rental-and-housing-laws": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.714Z"
+      "last_checked_at": "2026-12-08T03:03:45.133Z"
     },
-    "https://www.propertyshark.com/Real-Estate-Reports/2026/07/28/nyc-office-market-report-q2-2026/": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:37.830Z"
+    "https://www.northmarq.com/insights/insights/richmonds-multifamily-vacancy-holds-steady-amid-elevated-supply-q1-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.156Z"
     },
     "https://www.northmarq.com/news/featured-expert/manufactured-housing-communities-poised-growth-2026-affordability-crisis": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.972Z"
-    },
-    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/office.html": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:37.998Z"
-    },
-    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/multifamily-housing.html": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.010Z"
-    },
-    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/student-housing.html": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.103Z"
-    },
-    "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/about-dpie/code-enforcement/permanent-rent-stabilization-and-protection-act-prsa": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.112Z"
-    },
-    "https://www.odu.edu/sites/default/files/2026/documents/2026-mr-presentation.pdf": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.196Z"
-    },
-    "https://www.realtor.com/research/data/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.320Z"
-    },
-    "https://www.redfin.com/news/data-center/downloads/": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.493Z"
-    },
-    "https://www.ropesgray.com/en/insights/viewpoints/102mvfl/data-center-investment-in-2026-ai-demand-power-constraints-and-private-equity": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:38.508Z"
+      "last_checked_at": "2026-12-08T03:03:45.300Z"
     },
     "https://www.odu.edu/article/the-hampton-roads-real-estate-market-review-forecast-celebrates-its-30th-year": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.550Z"
+      "last_checked_at": "2026-12-08T03:03:45.355Z"
     },
-    "https://www.pwcva.gov/department/real-estate-assessments": {
+    "https://www.propertyshark.com/Real-Estate-Reports/2026/07/28/nyc-office-market-report-q2-2026/": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:38.560Z"
+      "last_checked_at": "2026-12-08T03:03:45.356Z"
+    },
+    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/multifamily-housing.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.440Z"
+    },
+    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/office.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.440Z"
+    },
+    "https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/student-housing.html": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.463Z"
+    },
+    "https://www.northmarq.com/insights/insights/vacancy-rises-richmond-new-multifamily-supply-continues-deliver": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.530Z"
+    },
+    "https://www.odu.edu/sites/default/files/2026/documents/2026-mr-presentation.pdf": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.637Z"
+    },
+    "https://www.princegeorgescountymd.gov/departments-offices/permitting-inspections-and-enforcement/about-dpie/code-enforcement/permanent-rent-stabilization-and-protection-act-prsa": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.797Z"
+    },
+    "https://www.realtor.com/research/data/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.894Z"
+    },
+    "https://www.redfin.com/news/data-center/downloads/": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:45.912Z"
     },
     "https://www.rva.gov/assessor-real-estate": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.710Z"
+      "last_checked_at": "2026-12-08T03:03:46.107Z"
     },
     "https://www.sf.gov/information--partial-exemption-newly-constructed-rental-units": {
       "ok": true,
       "status": 202,
-      "last_checked_at": "2026-12-01T03:58:38.759Z"
+      "last_checked_at": "2026-12-08T03:03:46.219Z"
+    },
+    "https://www.pwcva.gov/department/real-estate-assessments": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:46.232Z"
+    },
+    "https://www.ropesgray.com/en/insights/viewpoints/102mvfl/data-center-investment-in-2026-ai-demand-power-constraints-and-private-equity": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:46.243Z"
     },
     "https://www.savills.us/research_articles/256536/389555-0/northern-new-jersey-q1-2026-industrial-market-report": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:38.808Z"
-    },
-    "https://www.thesorso.com/answers/cap-rate-medical-office-building": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.974Z"
-    },
-    "https://www.virginiamultifamily.com/post/hampton-roads-commercial-real-estate-stability-opportunity-and-a-market-in-transition": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:38.983Z"
-    },
-    "https://www.tylercauble.com/blog/industrial-real-estate": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.053Z"
-    },
-    "https://www.walkerdunlop.com/outlooks/student-housing-outlook-2026": {
-      "ok": true,
-      "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.084Z"
+      "last_checked_at": "2026-12-08T03:03:46.347Z"
     },
     "https://www.roi-nj.com/2024/08/15/real_estate_development/marcus-millichap-report-finds-record-low-vacancy-and-strong-rent-growth-in-north-jersey-retail-market/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.171Z"
+      "last_checked_at": "2026-12-08T03:03:46.441Z"
     },
     "https://www.roi-nj.com/2026/07/02/real_estate_development/northern-and-central-n-j-office-market-pauses-after-recovery-industrial-leasing-strong-in-q2-cushman-wakefield-report/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.182Z"
+      "last_checked_at": "2026-12-08T03:03:46.446Z"
+    },
+    "https://www.walkerdunlop.com/outlooks/student-housing-outlook-2026": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:46.564Z"
+    },
+    "https://www.thesorso.com/answers/cap-rate-medical-office-building": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:46.626Z"
+    },
+    "https://www.tylercauble.com/blog/industrial-real-estate": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:46.628Z"
     },
     "https://www.zillow.com/prince-william-county-va/duplex-triplex/": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:39.382Z"
+      "last_checked_at": "2026-12-08T03:03:46.937Z"
     },
     "https://www.zillow.com/research/data/": {
       "ok": false,
       "status": 403,
-      "last_checked_at": "2026-12-01T03:58:39.472Z"
-    },
-    "https://www.princegeorgescountymd.gov/departments-offices/faq/permanent-rent-stabilization-law-housing-community-development/what-full-list-residence-and-building-types-are-exempt-law": {
-      "ok": false,
-      "status": 403,
-      "last_checked_at": "2026-12-01T03:58:39.521Z"
+      "last_checked_at": "2026-12-08T03:03:46.959Z"
     },
     "https://www.yardibreeze.com/blog/2026/03/state-of-self-storage-2026/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.676Z"
+      "last_checked_at": "2026-12-08T03:03:47.039Z"
     },
     "https://www.yardimatrix.com/blog/baltimore-multifamily-market-report/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:39.783Z"
+      "last_checked_at": "2026-12-08T03:03:47.250Z"
     },
-    "https://www3.newcastlede.gov/parcel/search/": {
-      "ok": true,
-      "status": 247,
-      "last_checked_at": "2026-12-01T03:58:40.051Z"
+    "https://www.princegeorgescountymd.gov/departments-offices/faq/permanent-rent-stabilization-law-housing-community-development/what-full-list-residence-and-building-types-are-exempt-law": {
+      "ok": false,
+      "status": 403,
+      "last_checked_at": "2026-12-08T03:03:47.338Z"
     },
     "https://www.tenantbase.com/chicago/q1-2026/": {
       "ok": true,
       "status": 200,
-      "last_checked_at": "2026-12-01T03:58:40.197Z"
+      "last_checked_at": "2026-12-08T03:03:47.361Z"
+    },
+    "https://www.virginiamultifamily.com/post/hampton-roads-commercial-real-estate-stability-opportunity-and-a-market-in-transition": {
+      "ok": true,
+      "status": 200,
+      "last_checked_at": "2026-12-08T03:03:47.635Z"
+    },
+    "https://www3.newcastlede.gov/parcel/search/": {
+      "ok": true,
+      "status": 247,
+      "last_checked_at": "2026-12-08T03:03:47.876Z"
     },
     "https://caanet.org/topics/ab-1482/": {
       "ok": false,
       "status": null,
-      "last_checked_at": "2026-12-01T03:58:50.182Z"
+      "last_checked_at": "2026-12-08T03:03:57.035Z"
     }
   }
 }
